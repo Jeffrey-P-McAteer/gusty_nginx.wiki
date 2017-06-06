@@ -13,3 +13,7 @@ This will be a very short wiki, containing simple notes and articles to useful i
 3. Don't forget to push the update to github so it can close the issue!
     * `git push`
 
+```
+!/bin/bash
+echo hello world
+```
