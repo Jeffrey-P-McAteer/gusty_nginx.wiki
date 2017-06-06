@@ -12,3 +12,6 @@ This will be a very short wiki, containing simple notes and articles to useful i
     * `git merge READMEUpdate -m 'This merge close #2'`
 3. Don't forget to push the update to github so it can close the issue!
     * `git push`
+4. Clean up github by deleting the remote branch
+    * `git push origin --delete READMEUpdate`
+
