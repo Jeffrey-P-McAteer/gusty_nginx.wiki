@@ -2,3 +2,5 @@ This will be a very short wiki, containing simple notes and articles to useful i
 
 [SO article on how to close git branches](https://stackoverflow.com/questions/8614112/how-to-close-off-a-git-branch)
 
+[SO article on undoing a git commit](https://stackoverflow.com/questions/2389361/undo-a-git-merge-that-hasnt-been-pushed-yet)
+ (tl;dr run `git reset --hard HEAD~1`)
