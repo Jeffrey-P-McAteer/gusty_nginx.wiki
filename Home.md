@@ -14,4 +14,6 @@ This will be a very short wiki, containing simple notes and articles to useful i
     * `git push`
 4. Clean up github by deleting the remote branch
     * `git push origin --delete READMEUpdate`
+5. Optionally remove the local branch
+    * `git branch -D READMEUpdate`
 
