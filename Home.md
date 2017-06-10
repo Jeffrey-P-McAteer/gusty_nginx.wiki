@@ -20,8 +20,9 @@ This will be a very short wiki, containing simple notes and articles to useful i
      $ ls
      Dockerfile		gusty-django.conf	nginx.conf
      README.md		makefile
-
-    ## Examine info about remote - e.g., branches
+    ```
+3. Examine info about remote - e.g., branches
+    ```
     $ git remote show origin
     * remote origin
       Fetch URL: https://github.com/Jeffrey-P-McAteer/gusty_nginx.git
