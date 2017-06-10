@@ -10,8 +10,9 @@ This will be a very short wiki, containing simple notes and articles to useful i
 1. Create clone
    * `git clone https://github.com/Jeffrey-P-McAteer/gusty_nginx.git`
 2. Examine what you cloned.
-   * `$ ls`
+   * 
      ```
+     $ ls
      0UMW		…otherFiles…		gusty_nginx
      $ cd gusty_nginx
      $ git remote -v
