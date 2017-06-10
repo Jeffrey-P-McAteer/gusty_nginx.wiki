@@ -22,7 +22,6 @@ This will be a very short wiki, containing simple notes and articles to useful i
      README.md		makefile
     ```
 ## Examine information about remote, e.g., branches
-    ```
     $ git remote show origin
     * remote origin
       Fetch URL: https://github.com/Jeffrey-P-McAteer/gusty_nginx.git
@@ -35,7 +34,6 @@ This will be a very short wiki, containing simple notes and articles to useful i
         master merges with remote master
       Local ref configured for 'git push':
         master pushes to master (up to date)
-     ```
 ## How to close an issue with a merge
 1. Switch to the branch you wish to merge TO
     * `git checkout master`
