@@ -6,6 +6,20 @@ This will be a very short wiki, containing simple notes and articles to useful i
 * [Closing issues with commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
 * [Explanation of GitHub with Diagrams](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
 
+## Cloning a GitHub to a local Git Repository
+1. Create clone
+   * `git clone https://github.com/Jeffrey-P-McAteer/gusty_nginx.git`
+2. Examine what you cloned.
+   * `$ ls`
+     ```
+     0UMW		…otherFiles…		gusty_nginx
+     $ cd gusty_nginx
+     $ git remote -v
+     origin	https://github.com/Jeffrey-P-McAteer/gusty_nginx.git (fetch)
+     origin	https://github.com/Jeffrey-P-McAteer/gusty_nginx.git (push)
+     ```
+
+
 ## How to close an issue with a merge
 1. Switch to the branch you wish to merge TO
     * `git checkout master`
