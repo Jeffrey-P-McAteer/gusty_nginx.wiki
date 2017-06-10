@@ -22,7 +22,6 @@ This will be a very short wiki, containing simple notes and articles to useful i
      README.md		makefile
     ```
 ## Examine information about remote, e.g., branches
-
     ```
     $ git remote show origin
     * remote origin
