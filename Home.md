@@ -21,7 +21,8 @@ This will be a very short wiki, containing simple notes and articles to useful i
      Dockerfile		gusty-django.conf	nginx.conf
      README.md		makefile
     ```
-3. Examine info about remote - e.g., branches
+## Examine information about remote, e.g., branches
+
     ```
     $ git remote show origin
     * remote origin
