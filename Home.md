@@ -10,7 +10,6 @@ This will be a very short wiki, containing simple notes and articles to useful i
 1. Create clone
    * `git clone https://github.com/Jeffrey-P-McAteer/gusty_nginx.git`
 2. Examine what you cloned.
-   * 
      ```
      $ ls
      0UMW		…otherFiles…		gusty_nginx
@@ -18,9 +17,24 @@ This will be a very short wiki, containing simple notes and articles to useful i
      $ git remote -v
      origin	https://github.com/Jeffrey-P-McAteer/gusty_nginx.git (fetch)
      origin	https://github.com/Jeffrey-P-McAteer/gusty_nginx.git (push)
+     $ ls
+     Dockerfile		gusty-django.conf	nginx.conf
+     README.md		makefile
+
+    ## Examine info about remote - e.g., branches
+    $ git remote show origin
+    * remote origin
+      Fetch URL: https://github.com/Jeffrey-P-McAteer/gusty_nginx.git
+      Push  URL: https://github.com/Jeffrey-P-McAteer/gusty_nginx.git
+      HEAD branch: master
+      Remote branches:
+        django_install_script tracked
+        master                tracked
+      Local branch configured for 'git pull':
+        master merges with remote master
+      Local ref configured for 'git push':
+        master pushes to master (up to date)
      ```
-
-
 ## How to close an issue with a merge
 1. Switch to the branch you wish to merge TO
     * `git checkout master`
