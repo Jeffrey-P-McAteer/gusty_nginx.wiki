@@ -7,6 +7,15 @@ This will be a very short wiki, containing simple notes and articles to useful i
 * [Explanation of GitHub with Diagrams](https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell)
 * [Explanation of Tags](https://git-scm.com/book/en/v2/Git-Basics-Tagging)
 
+## User Name, email
+1. Examine my user name and user email
+   * `git config --global user.name
+     `your name`
+   * `git config --global user.email
+     `your email`
+2. Change my user email
+   * `git config --global user.email "newName@mail.com"
+
 ## Cloning a GitHub to a local Git Repository
 1. Create clone
    * `git clone https://github.com/Jeffrey-P-McAteer/gusty_nginx.git`
