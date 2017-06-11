@@ -10,17 +10,17 @@ This will be a very short wiki, containing simple notes and articles to useful i
 ## User Name, email
 1. Examine my user name and user email
    ```
-   git config --global user.name
+   $ git config --global user.name
    your name
-   git config --global user.email
+   $ git config --global user.email
    your email
    ```
 2. Change my user email
-   * `git config --global user.email "newName@mail.com"`
+   * `$ git config --global user.email "newName@mail.com"`
 
 ## Cloning a GitHub to a local Git Repository
 1. Create clone
-   * `git clone https://github.com/Jeffrey-P-McAteer/gusty_nginx.git`
+   * `$ git clone https://github.com/Jeffrey-P-McAteer/gusty_nginx.git`
 2. Examine what you cloned.
      ```
      $ ls
@@ -48,7 +48,7 @@ This will be a very short wiki, containing simple notes and articles to useful i
         master pushes to master (up to date)
 ## How to create a tag
 1. Git allows your to tag specific points as being important - like V1.0.  No tags shown as follows
-   * `git tag`
+   * `$ git tag`
 2. Examine the checksums of the commits.
    ```
    $ git log --pretty=oneline
@@ -83,13 +83,13 @@ This will be a very short wiki, containing simple notes and articles to useful i
 
 ## How to close an issue with a merge
 1. Switch to the branch you wish to merge TO
-    * `git checkout master`
+    * `$ git checkout master`
 2. Run the merge with a commit message containing a keyword and an issue number
-    * `git merge READMEUpdate -m 'This merge close #2'`
+    * `$ git merge READMEUpdate -m 'This merge close #2'`
 3. Don't forget to push the update to github so it can close the issue!
-    * `git push`
+    * `$ git push`
 4. Clean up github by deleting the remote branch
-    * `git push origin --delete READMEUpdate`
+    * `$ git push origin --delete READMEUpdate`
 5. Optionally remove the local branch
-    * `git branch -D READMEUpdate`
+    * `$ git branch -D READMEUpdate`
 
