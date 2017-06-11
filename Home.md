@@ -14,7 +14,7 @@ This will be a very short wiki, containing simple notes and articles to useful i
    * `git config --global user.email
      `your email`
 2. Change my user email
-   * `git config --global user.email "newName@mail.com"
+   * `git config --global user.email "newName@mail.com"`
 
 ## Cloning a GitHub to a local Git Repository
 1. Create clone
