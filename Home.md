@@ -9,9 +9,9 @@ This will be a very short wiki, containing simple notes and articles to useful i
 
 ## User Name, email
 1. Examine my user name and user email
-   * `git config --global user.name
+   * `git config --global user.name`
      `your name`
-   * `git config --global user.email
+   * `git config --global user.email`
      `your email`
 2. Change my user email
    * `git config --global user.email "newName@mail.com"`
